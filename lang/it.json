@@ -98,5 +98,6 @@
   "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut oder schreiben Sie uns direkt per E-Mail.": "Non è stato possibile inviare il messaggio. Riprovi più tardi o ci scriva direttamente via e-mail.",
   "Nachricht senden": "Invia messaggio",
   "Wird gesendet …": "Invio in corso …",
-  "Vielen Dank für Ihre Nachricht. Wir melden uns in Kürze bei Ihnen.": "Grazie per il suo messaggio. La ricontatteremo al più presto."
+  "Vielen Dank für Ihre Nachricht. Wir melden uns in Kürze bei Ihnen.": "Grazie per il suo messaggio. La ricontatteremo al più presto.",
+  "Die Sicherheitsprüfung ist fehlgeschlagen. Bitte versuchen Sie es erneut.": "La verifica di sicurezza non è riuscita. Riprovi."
 }

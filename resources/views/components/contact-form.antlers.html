@@ -1,3 +1,6 @@
+{{ if config:services.turnstile.site_key }}
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+{{ /if }}
 <form action="/!/forms/kontakt" method="POST" novalidate x-data="contactForm" x-on:submit.prevent="submit" class="mt-10 max-w-xl" aria-label="{{ 'Kontaktformular' | trans }}">
   {{ csrf_field }}
   <input type="hidden" name="locale" value="{{ site:short_locale }}">
@@ -38,6 +41,12 @@
         class="w-full bg-white/10 border border-white/30 px-4 py-3 text-base text-white focus:outline-none focus:border-white focus:bg-white/15 transition-colors resize-y aria-invalid:border-white aria-invalid:border-2"></textarea>
       <p id="contact-message-error" x-show="errors.inquiry" x-cloak class="mt-2 text-sm font-medium">{{ "Bitte schreiben Sie uns eine Nachricht." | trans }}</p>
     </div>
+    {{ if config:services.turnstile.site_key }}
+      <div class="md:col-span-2">
+        <div class="cf-turnstile" x-ref="turnstile" data-sitekey="{{ config:services.turnstile.site_key }}" data-theme="dark" data-language="{{ site:short_locale }}" data-size="flexible"></div>
+        <p x-show="errors.turnstile" x-cloak role="alert" class="mt-2 text-sm font-medium">{{ "Die Sicherheitsprüfung ist fehlgeschlagen. Bitte versuchen Sie es erneut." | trans }}</p>
+      </div>
+    {{ /if }}
     <div class="md:col-span-2 flex flex-col items-start gap-4">
       <p x-show="failed" x-cloak role="alert" class="text-sm font-medium">{{ "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut oder schreiben Sie uns direkt per E-Mail." | trans }}</p>
       <button type="submit" x-bind:disabled="sending" class="bg-white/10 border border-white/30 text-white px-5 py-3 text-sm font-semibold cursor-pointer hover:bg-white hover:border-white hover:text-accent focus:outline-none focus-visible:bg-white focus-visible:border-white focus-visible:text-accent transition-colors disabled:opacity-70 disabled:cursor-wait">

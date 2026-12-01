@@ -37,6 +37,8 @@ export function contactForm() {
         this.failed = true;
       } finally {
         this.sending = false;
+        // Turnstile tokens are single-use, so every attempt needs a fresh one.
+        if (this.$refs.turnstile && window.turnstile) window.turnstile.reset(this.$refs.turnstile);
       }
     },
   };
