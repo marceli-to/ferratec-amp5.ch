@@ -30,4 +30,5 @@ Thumbs.db
 /content
 /public/assets
 /users
-/resources/users
+/resources/users/storage/forms
+error_log
