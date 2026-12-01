@@ -84,5 +84,19 @@
   "Datei herunterladen": "Télécharger le fichier",
   "Link öffnen": "Ouvrir le lien",
   "AMP5 Ladeinfrastruktur für Tiefgaragen und Parkplätze im Freien: modular, zentral gesteuert, für über 20 Jahre Betrieb. Exklusiv über Ferratec in der Schweiz.": "Recharge AMP5 pour parkings souterrains et extérieurs : modulaire, gestion centralisée, conçue pour plus de 20 ans. Exclusivement via Ferratec en Suisse.",
-  "Seite nicht gefunden": "Page introuvable"
+  "Seite nicht gefunden": "Page introuvable",
+  "Kontaktformular": "Formulaire de contact",
+  "Name": "Nom",
+  "Firma": "Entreprise",
+  "E-Mail": "E-mail",
+  "Telefon": "Téléphone",
+  "Nachricht": "Message",
+  "optional": "facultatif",
+  "Bitte geben Sie Ihren Namen ein.": "Veuillez indiquer votre nom.",
+  "Bitte geben Sie eine gültige E-Mail-Adresse ein.": "Veuillez indiquer une adresse e-mail valide.",
+  "Bitte schreiben Sie uns eine Nachricht.": "Veuillez nous écrire un message.",
+  "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut oder schreiben Sie uns direkt per E-Mail.": "Le message n'a pas pu être envoyé. Veuillez réessayer plus tard ou nous écrire directement par e-mail.",
+  "Nachricht senden": "Envoyer le message",
+  "Wird gesendet …": "Envoi en cours …",
+  "Vielen Dank für Ihre Nachricht. Wir melden uns in Kürze bei Ihnen.": "Merci pour votre message. Nous vous répondrons dans les plus brefs délais."
 }

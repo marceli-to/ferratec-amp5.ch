@@ -1,0 +1,9 @@
+title: Kontakt
+honeypot: website
+store: true
+email:
+  -
+    to: Raphael.Bichsel@ferratec.ch
+    reply_to: '{{ email }}'
+    subject: 'Kontaktanfrage amp5.ch – {{ name }}'
+    html: emails/kontakt

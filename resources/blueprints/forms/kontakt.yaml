@@ -1,0 +1,58 @@
+tabs:
+  main:
+    display: Hauptteil
+    sections:
+      -
+        fields:
+          -
+            handle: name
+            field:
+              type: text
+              display: Name
+              validate:
+                - required
+                - 'max:200'
+          -
+            handle: company
+            field:
+              type: text
+              display: Firma
+              validate:
+                - nullable
+                - 'max:200'
+          -
+            handle: email
+            field:
+              type: text
+              input_type: email
+              display: E-Mail
+              validate:
+                - required
+                - email
+                - 'max:200'
+          -
+            handle: phone
+            field:
+              type: text
+              input_type: tel
+              display: Telefon
+              validate:
+                - nullable
+                - 'max:50'
+          -
+            handle: inquiry
+            field:
+              type: textarea
+              display: Nachricht
+              validate:
+                - required
+                - 'max:5000'
+          -
+            handle: locale
+            field:
+              type: text
+              display: Sprache
+              visibility: hidden
+              validate:
+                - nullable
+                - "in:de,en,fr,it"

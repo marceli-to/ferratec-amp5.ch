@@ -1,0 +1,9 @@
+<p>Neue Kontaktanfrage über amp5.ch:</p>
+<p>
+	<b>Name:</b> {{ name | sanitize }}<br>
+	{{ if company }}<b>Firma:</b> {{ company | sanitize }}<br>{{ /if }}
+	<b>E-Mail:</b> {{ email | sanitize }}<br>
+	{{ if phone }}<b>Telefon:</b> {{ phone | sanitize }}<br>{{ /if }}
+	<b>Sprache:</b> {{ locale | sanitize | upper }}
+</p>
+<p><b>Nachricht:</b><br>{{ inquiry | sanitize | nl2br }}</p>
