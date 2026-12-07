@@ -11,7 +11,7 @@
 {{ else }}
   {{ seo_title = title + ' – AMP5 • Ferratec' }}
 {{ /if }}
-{{ seo_description = meta_description ?? teaser ?? ('AMP5 Ladeinfrastruktur für Tiefgaragen und Parkplätze im Freien: modular, zentral gesteuert, für über 20 Jahre Betrieb. Exklusiv über Ferratec in der Schweiz.' | trans) }}
+{{ seo_description = meta_description ?? teaser ?? ('AMP5 Ladeinfrastruktur für Parkhäuser und Parkplätze im Freien: modular, zentral gesteuert, für über 20 Jahre Betrieb. Exklusiv über Ferratec in der Schweiz.' | trans) }}
 <title>{{ seo_title | sanitize }}</title>
 <meta name="description" content="{{ seo_description | strip_tags | safe_truncate(160, '…') | sanitize }}">
 {{ if environment != 'production' || is_error }}

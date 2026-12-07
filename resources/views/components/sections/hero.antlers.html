@@ -8,8 +8,21 @@
       {{ "Ladeinfrastruktur. Als System gedacht." | trans }}
     </h1>
     <p class="text-2xl md:text-3xl font-semibold tracking-tight text-zinc-900 mb-8">
-      {{ "Für Tiefgaragen und Parkplätze im Freien." | trans }}
+      {{ "Für Parkhäuser und Parkplätze im Freien." | trans }}
     </p>
+    <video
+      class="w-full aspect-video bg-zinc-900 object-cover mb-10"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      poster="/video/amp5-hero.jpg"
+      aria-hidden="true"
+      x-data
+      x-init="if (matchMedia('(prefers-reduced-motion: reduce)').matches) { $el.removeAttribute('autoplay'); $el.pause() }">
+      <source src="/video/amp5-hero.mp4" type="video/mp4">
+    </video>
     <p class="text-lg text-zinc-500 mb-10 max-w-3xl">
       {{ "Ausgelegt auf über 20 Jahre Betrieb – erweiterbar, wartbar, zukunftssicher. Vertrieb, Schulung und Support durch Ferratec Technics AG, Ihren Schweizer Spezialisten für E-Mobility." | trans }}
     </p>
