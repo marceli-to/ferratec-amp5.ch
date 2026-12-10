@@ -20,7 +20,7 @@
       poster="/video/amp5-hero.jpg"
       aria-hidden="true"
       x-data
-      x-init="if (matchMedia('(prefers-reduced-motion: reduce)').matches) { $el.removeAttribute('autoplay'); $el.pause() }">
+      x-init="$el.defaultPlaybackRate = 0.5; $el.playbackRate = 0.5; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { $el.removeAttribute('autoplay'); $el.pause() }">
       <source src="/video/amp5-hero.mp4" type="video/mp4">
     </video>
     <p class="text-lg text-zinc-500 mb-10 max-w-3xl">
